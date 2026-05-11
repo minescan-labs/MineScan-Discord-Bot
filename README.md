@@ -1,6 +1,6 @@
 # MineScan Discord Bot
 
-Discord bot for searching and getting info about Minecraft servers using the mcapi.shit.vc API.
+Discord bot for searching and getting info about Minecraft servers using the [data.minescan.xyz](https://minescan.xyz/docs) API.
 
 **[Join the Discord](https://discord.gg/AYbDNEWgHE)**
 
